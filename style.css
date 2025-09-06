@@ -1,0 +1,88 @@
+/* RESET CSS BROWSER */
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    background-color: #F5D04E;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: white;
+    height: 495px;
+    max-width: 330px;
+    border: solid 1px black;
+    border-radius: 12px ;
+    box-shadow: 8px 8px 0 black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 15px;
+    padding-top: 70px;
+    padding-right: 10px;
+    padding-bottom: 50px;
+    margin: 30px;
+}
+
+
+
+.learn {
+    background-color: #F5D04E;
+    padding: 6px;
+    width: 35%;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.public {
+    font-family: sans-serif;
+    color: #3a3838;
+    padding-bottom: 20px;
+}
+
+h2 {
+    font-family: sans-serif;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.these {
+    color: #868686;
+    font-family: sans-serif;
+    padding-bottom: 15px;
+    line-height: 25px;
+}
+
+.avatar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar img{
+    width: 40px;
+}
+
+.avatar-txt {
+    font-weight: bold;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+.banner {
+    border-radius: 10px;
+    margin-bottom: 15px;
+
+}
